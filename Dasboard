@@ -1,0 +1,382 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Driven Budget Forecasting | PrintPerfect Customs</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4F46E5, #06B6D4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fa-solid fa-chart-line text-indigo-600 text-2xl mr-2"></i>
+                    <span class="font-bold text-xl text-gray-900">PrintPerfect <span class="text-indigo-600">AI</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#dashboard" class="text-gray-600 hover:text-indigo-600 transition">Dashboard</a>
+                    <a href="#insights" class="text-gray-600 hover:text-indigo-600 transition">Insights</a>
+                    <a href="#methodology" class="text-gray-600 hover:text-indigo-600 transition">Methodology</a>
+                    <a href="https://github.com/" target="_blank" class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition">View Report</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+                    Transforming Budgeting with <span class="gradient-text">Artificial Intelligence</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8">
+                    A comprehensive managerial accounting project analyzing the shift from traditional static budgeting to AI-driven flexible forecasting for PrintPerfect Customs.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#dashboard" class="bg-indigo-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">Explore Forecasts</a>
+                    <a href="#insights" class="border border-gray-300 text-gray-700 px-6 py-3 rounded-md font-semibold hover:bg-gray-50 transition">Key Findings</a>
+                </div>
+            </div>
+            <div class="relative">
+                <!-- Simple illustration placeholder or abstract shapes -->
+                <div class="absolute top-0 -left-4 w-72 h-72 bg-indigo-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                <div class="absolute top-0 -right-4 w-72 h-72 bg-cyan-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                <div class="absolute -bottom-8 left-20 w-72 h-72 bg-pink-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+                <div class="relative bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+                    <h3 class="font-bold text-gray-500 text-xs uppercase tracking-wider mb-2">Annual Profit Projection</h3>
+                    <div class="flex items-end space-x-2 h-40">
+                        <div class="w-1/3 bg-gray-200 rounded-t-md h-3/4 relative group">
+                            <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white text-xs py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition">Traditional</div>
+                        </div>
+                        <div class="w-1/3 bg-indigo-500 rounded-t-md h-full relative group">
+                            <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-indigo-600 text-white text-xs py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition">AI Model</div>
+                        </div>
+                        <div class="w-1/3 bg-cyan-400 rounded-t-md h-5/6 relative group">
+                             <div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-cyan-600 text-white text-xs py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition">Actual</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-between text-sm font-semibold">
+                        <span>Static</span>
+                        <span class="text-indigo-600">AI-Driven</span>
+                        <span>Actual</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Financial Forecast Dashboard</h2>
+                <p class="mt-4 text-gray-600">Comparing Traditional Static Methods vs. AI-Based Flexible Budgeting</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Annual Sales Forecast</h3>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">+4.3% vs Trad.</span>
+                    </div>
+                    <div class="flex items-baseline">
+                        <span class="text-3xl font-bold text-gray-900">$408,000</span>
+                        <span class="ml-2 text-sm text-gray-500">AI Model</span>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-2">vs $391,000 (Traditional)</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Operating Profit</h3>
+                        <span class="bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-full">High Confidence</span>
+                    </div>
+                    <div class="flex items-baseline">
+                        <span class="text-3xl font-bold text-gray-900">$104,400</span>
+                        <span class="ml-2 text-sm text-gray-500">AI Model</span>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-2">vs $95,050 (Traditional)</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Peak Month Variance</h3>
+                        <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">Critical</span>
+                    </div>
+                    <div class="flex items-baseline">
+                        <span class="text-3xl font-bold text-gray-900">+$24,417</span>
+                        <span class="ml-2 text-sm text-gray-500">Dec Sales</span>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-2">AI identifies massive peak vs flat traditional model</p>
+                </div>
+            </div>
+
+            <!-- Main Chart -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-lg font-bold text-gray-800">Monthly Revenue Comparison</h3>
+                    <div class="flex space-x-2">
+                        <span class="flex items-center text-xs text-gray-500"><span class="w-3 h-3 rounded-full bg-red-500 mr-1"></span> Traditional</span>
+                        <span class="flex items-center text-xs text-gray-500"><span class="w-3 h-3 rounded-full bg-indigo-600 mr-1"></span> AI-Forecast</span>
+                    </div>
+                </div>
+                <div class="relative h-80 w-full">
+                    <canvas id="revenueChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section id="insights" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Managerial Insights</h2>
+                <p class="mt-4 text-gray-600 max-w-3xl">
+                    By utilizing AI causal forecasting, we moved beyond simple averages to uncover deep strategic insights for inventory, pricing, and capacity planning.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Insight 1 -->
+                <div class="flex items-start p-6 bg-gray-50 rounded-lg hover:bg-indigo-50 transition border-l-4 border-indigo-600">
+                    <div class="flex-shrink-0">
+                        <i class="fa-solid fa-boxes-stacked text-indigo-600 text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-900">Inventory Optimization (JIT)</h4>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            Traditional static budgets would lead to massive overstock in Q1. AI's seasonal curve recommends a strict <strong>Just-in-Time (JIT)</strong> approach for Jan-Mar and bulk purchasing in Aug/Sep for the Q4 peak.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Insight 2 -->
+                <div class="flex items-start p-6 bg-gray-50 rounded-lg hover:bg-indigo-50 transition border-l-4 border-cyan-500">
+                    <div class="flex-shrink-0">
+                        <i class="fa-solid fa-tags text-cyan-600 text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-900">Activity-Based Costing (ABC)</h4>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            The AI model segments sales by complexity. We can now move MOH allocation from Direct Labor Hours to activity pools like "Screen Setups" and "Design Complexity" for accurate <strong>Batch Costing</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Insight 3 -->
+                <div class="flex items-start p-6 bg-gray-50 rounded-lg hover:bg-indigo-50 transition border-l-4 border-pink-500">
+                    <div class="flex-shrink-0">
+                        <i class="fa-solid fa-industry text-pink-600 text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-900">Capital Budgeting</h4>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            The predicted $57k December peak exceeds current capacity. A formal NPV analysis is now justified to evaluate investing in a high-speed DTG printer to capture this demand.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Insight 4 -->
+                <div class="flex items-start p-6 bg-gray-50 rounded-lg hover:bg-indigo-50 transition border-l-4 border-green-500">
+                    <div class="flex-shrink-0">
+                        <i class="fa-solid fa-handshake text-green-600 text-xl"></i>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-900">Make-or-Buy Decisions</h4>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            With accurate peak forecasts, we can identify exactly when internal capacity breaks. We can pre-negotiate outsourcing contracts for orders exceeding capacity in Q4 using <strong>Relevant Costing</strong> data.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology / Appendix C -->
+    <section id="methodology" class="py-16 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold">Methodology & AI Utilization</h2>
+                <p class="mt-4 text-gray-400">Transparent documentation of the AI tools and prompts used to generate this analysis.</p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-gray-700 text-gray-400 text-xs uppercase tracking-wider">
+                            <th class="py-3">Phase</th>
+                            <th class="py-3">AI Prompt Used</th>
+                            <th class="py-3">Outcome</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm text-gray-300">
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 font-semibold text-indigo-400">1. Data Simulation</td>
+                            <td class="py-4 pr-8 italic">"Act as a managerial accountant. Create 12 months of historical sales... Ensure data shows strong seasonality... allow monthly CM Ratio to fluctuate..."</td>
+                            <td class="py-4">Generated realistic, seasonal dataset with varied cost structures.</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 font-semibold text-indigo-400">2. Traditional Forecast</td>
+                            <td class="py-4 pr-8 italic">"Calculate Year 2 sales assuming 15% annual growth applied as a flat monthly average. State CM Ratio and Breakeven..."</td>
+                            <td class="py-4">Created the "Static Budget" baseline for comparison.</td>
+                        </tr>
+                        <tr class="border-b border-gray-800">
+                            <td class="py-4 font-semibold text-indigo-400">3. AI Forecasting</td>
+                            <td class="py-4 pr-8 italic">"Using the sales seasonality pattern... apply a 20% annual growth rate... Generate detailed monthly forecast... based on a Causal Model..."</td>
+                            <td class="py-4"> produced the "Flexible Budget" accounting for trend + seasonality.</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 font-semibold text-indigo-400">4. Insights</td>
+                            <td class="py-4 pr-8 italic">"Provide 4 key strategic recommendations integrating core MBA concepts like Make-or-Buy, Capital Budgeting..."</td>
+                            <td class="py-4">Synthesized data into actionable strategic advice.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Code Snippet Preview -->
+            <div class="mt-12 bg-gray-800 p-6 rounded-lg font-mono text-xs text-green-400 overflow-x-auto shadow-inner border border-gray-700">
+                <p class="text-gray-500 mb-2">// Sample Python Code Logic used for ML Causal Forecast (Appendix B)</p>
+                <p>import pandas as pd</p>
+                <p># ... (See full code in report)</p>
+                <p># Calculate Trend Factor: 15% organic + 5% causal boost</p>
+                <p>annual_growth_rate = 0.20</p>
+                <p>target_revenue_y2 = base_revenue_y1 * (1 + annual_growth_rate)</p>
+                <p># Distribute using Seasonal Index</p>
+                <p>df_y2['AI_Sales_Forecast'] = (df_y2['Base_Revenue_Y2'] * df_y2['Seasonal_Index'])</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm">&copy; 2025 PrintPerfect Customs. Managerial Accounting Project.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="text-gray-400 hover:text-gray-500"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gray-500"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chart Script -->
+    <script>
+        const ctx = document.getElementById('revenueChart').getContext('2d');
+        
+        // Data from Report
+        const labels = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        const traditionalData = [32583, 32583, 32583, 32583, 32583, 32583, 32583, 32583, 32583, 32583, 32583, 32583];
+        const aiData = [21500, 23000, 26000, 28000, 34000, 31000, 27500, 29500, 38000, 42500, 48000, 57000];
+
+        const revenueChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [
+                    {
+                        label: 'Traditional Forecast (Static)',
+                        data: traditionalData,
+                        borderColor: '#ef4444', // Red-500
+                        backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                        borderWidth: 2,
+                        borderDash: [5, 5], // Dashed line for static
+                        pointRadius: 0,
+                        fill: false,
+                        tension: 0.1
+                    },
+                    {
+                        label: 'AI Forecast (Flexible)',
+                        data: aiData,
+                        borderColor: '#4f46e5', // Indigo-600
+                        backgroundColor: 'rgba(79, 70, 229, 0.1)',
+                        borderWidth: 3,
+                        pointBackgroundColor: '#fff',
+                        pointBorderColor: '#4f46e5',
+                        pointRadius: 4,
+                        pointHoverRadius: 6,
+                        fill: true,
+                        tension: 0.4 // Smooth curve
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            usePointStyle: true,
+                            boxWidth: 8
+                        }
+                    },
+                    tooltip: {
+                        mode: 'index',
+                        intersect: false,
+                        backgroundColor: 'rgba(17, 24, 39, 0.9)',
+                        titleFont: { size: 13 },
+                        bodyFont: { size: 13 },
+                        padding: 10,
+                        cornerRadius: 4
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: '#f3f4f6'
+                        },
+                        ticks: {
+                            callback: function(value) {
+                                return '$' + value.toLocaleString();
+                            }
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                },
+                interaction: {
+                    mode: 'nearest',
+                    axis: 'x',
+                    intersect: false
+                }
+            }
+        });
+    </script>
+</body>
+</html>
